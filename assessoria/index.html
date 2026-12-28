@@ -1,268 +1,298 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Assessoria em Gestão Empresarial | Monitore</title>
-<meta name="description" content="A Monitore ajuda sua empresa a identificar o que precisa ser organizado, estruturar soluções e apoiar sua implantação.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assessoria em Gestão Empresarial | Monitore Negócios</title>
+<meta name="description" content="A Monitore trabalha junto com sua empresa para diagnosticar necessidades, estruturar soluções de gestão e apoiar sua implantação.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-.mne-page{--navy:#061a34;--blue:#263f7d;--cyan:#3285b4;--light:#f3f6fa;--ink:#28384b;--muted:#617084;--line:#dce3ec;font-family:Montserrat,Arial,sans-serif;color:var(--ink);font-size:16px;line-height:1.7;width:100%;overflow:hidden}
-.mne-page *{box-sizing:border-box}.mne-page .wrap{width:min(1160px,calc(100% - 56px));margin:auto}
-.mne-page h1,.mne-page h2,.mne-page h3{font-size:20px;line-height:1.4;color:var(--navy);font-weight:700;margin:0 0 9px}
-.mne-page h1{font-size:30px;line-height:1.25;letter-spacing:-.02em;font-weight:800;margin:0 0 18px}
-.mne-page h2{font-size:30px;line-height:1.3;letter-spacing:-.02em;color:var(--navy);font-weight:800;margin:0 0 16px}
-.mne-page h3{font-size:20px;line-height:1.4;color:var(--navy);font-weight:700;margin:0 0 9px}
-.mne-page p{margin-top:0}.mne-page section{padding:54px 0}
-.mne-page .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);font-weight:800;margin:0 0 15px}
-.mne-page .intro{font-size:16px;line-height:1.75;color:var(--muted);max-width:900px}
-.mne-page .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 23px;min-height:50px;border-radius:28px;background:#3285b4;color:#fff;text-decoration:none;font-size:13px;font-weight:800;transition:.2s}
-.mne-page .btn:hover{background:#246b94;transform:translateY(-2px)}
-.mne-page .btn.secondary{background:transparent;border:1px solid rgba(255,255,255,.7);color:white}
-.mne-page .btn.secondary:hover{background:rgba(255,255,255,.1)}
-.mne-page .actions{display:flex;flex-wrap:wrap;gap:12px}
-.mne-page .header{background:#061a34;border-bottom:1px solid rgba(255,255,255,.12);position:relative;z-index:5}
-.mne-page .nav{min-height:99px;display:flex;align-items:center;justify-content:space-between;gap:28px}
-.mne-page .mne-brand-logo{display:block!important;width:330px!important;max-width:42%!important;height:auto!important;max-height:82px!important;object-fit:contain!important}
-.mne-page .links{display:flex;align-items:center;gap:21px}
-.mne-page .links a{font-size:18px;font-weight:600;color:#fff;text-decoration:none;white-space:nowrap}
-.mne-page .links a:hover{color:var(--cyan)}
-.mne-page .links .nav-cta{background:transparent;color:#fff;padding:12px 22px;border:1px solid #3285b4;border-radius:28px;display:inline-flex;align-items:center;gap:10px;min-height:50px}
-.mne-page .whatsapp-chat-icon{width:23px;height:23px;display:block;flex:0 0 23px}
-.mne-page .hero{background:linear-gradient(115deg,#061a34 0%,#102b58 72%,#21417b 100%);color:white;padding:68px 0 42px;position:relative;overflow:hidden}
-.mne-page .hero:after{content:"";position:absolute;width:460px;height:460px;right:-140px;top:-150px;border:1px solid rgba(255,255,255,.16);border-radius:50%;box-shadow:0 0 0 48px rgba(255,255,255,.035),0 0 0 96px rgba(255,255,255,.025)}
-.mne-page .hero-content{max-width:920px;position:relative;z-index:1}
-.mne-page .hero .kicker{color:#75c5df}.mne-page .hero h1{color:#fff}.mne-page .hero h1 span{color:#83c9e5}
-.mne-page .hero .intro{color:#e0e8f1;margin-bottom:28px}
-.mne-page .hero-bottom{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:12px 30px;border-top:1px solid rgba(255,255,255,.2);padding-top:15px;margin-top:32px;color:#d3deeb;font-size:11px;font-weight:700;letter-spacing:.12em}
-.mne-page .two-col{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
-.mne-page .copy p{font-size:16px;color:var(--muted)}
-.mne-page .callout{border-left:4px solid #3285b4;padding:7px 0 7px 22px;color:var(--navy);font-size:18px;font-weight:700;line-height:1.55;margin-top:22px}
-.mne-page .soft{background:var(--light)}
-.mne-page .problem-list{border-top:1px solid var(--line)}
-.mne-page .problem{padding:16px 0;border-bottom:1px solid var(--line)}
-.mne-page .problem strong{display:block;color:var(--navy);font-size:15px;margin-bottom:3px}
-.mne-page .problem p{font-size:16px;color:var(--muted);margin:0}
-.mne-page .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:35px}
-.mne-page .step{border-top:3px solid var(--cyan);background:var(--light);padding:20px 17px}
-.mne-page .step .n{font-size:11px;color:var(--cyan);font-weight:800;letter-spacing:.12em}
-.mne-page .step h3{font-size:16px;margin:9px 0}
-.mne-page .step p{font-size:16px;color:var(--muted);margin:0}
-.mne-page .areas{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
-.mne-page .area{background:white;border:1px solid var(--line);padding:25px}
-.mne-page .area .n{display:block;color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:.12em;margin-bottom:9px}
-.mne-page .area h3{font-size:19px}
-.mne-page .area p{font-size:16px;color:var(--muted);margin:0 0 13px}
-.mne-page .area ul{padding-left:19px;margin:0}
-.mne-page .area li{font-size:16px;color:#52657a;margin:5px 0}
-.mne-page .note{margin-top:25px;padding:19px 23px;background:#eaf2f8;border-left:4px solid var(--cyan);color:var(--navy);font-size:14px;font-weight:600}
-.mne-page .deliveries{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
-.mne-page .delivery{border-top:2px solid var(--cyan);padding-top:17px}
-.mne-page .delivery h3{font-size:17px}.mne-page .delivery p{font-size:16px;color:var(--muted);margin:0}
-.mne-page .dark{background:var(--navy);color:white}
-.mne-page .dark h2{color:white}.mne-page .dark .kicker{color:#75c5df}.mne-page .dark .intro{color:#d7e2ed}
-.mne-page .services{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;margin-top:34px}
-.mne-page .service{padding:23px;border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.045)}
-.mne-page .service h3{color:#fff;font-size:18px}.mne-page .service p{font-size:16px;color:#d6e0eb;margin:0}
-.mne-page .service .tag{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#83c9e5;font-weight:800;display:block;margin-bottom:8px}
-.mne-page .difference{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:32px}
-.mne-page .difference-card{border:1px solid var(--line);padding:24px;background:#fff}
-.mne-page .difference-card h3{margin-bottom:5px}.mne-page .difference-card .purpose{color:var(--cyan);font-weight:800;font-size:12px;margin-bottom:10px}
-.mne-page .difference-card p{font-size:16px;color:var(--muted);margin:0}
-.mne-page .faq{max-width:900px;margin-top:28px}
-.mne-page details{border-top:1px solid var(--line);padding:18px 0}
-.mne-page details:last-child{border-bottom:1px solid var(--line)}
-.mne-page summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;color:var(--navy);font-weight:700;font-size:14px}
-.mne-page summary::-webkit-details-marker{display:none}.mne-page summary:after{content:"+";font-size:21px;color:var(--cyan)}
-.mne-page details[open] summary:after{content:"−"}
-.mne-page details p{font-size:16px;color:var(--muted);margin:10px 35px 0 0}
-.mne-page .final{text-align:center;background:linear-gradient(115deg,#102b58,#061a34);color:#fff}
-.mne-page .final h2{color:#fff;max-width:850px;margin:0 auto 18px}
-.mne-page .final p{color:#dce6ef;max-width:760px;margin:0 auto 25px;font-size:16px}
-.mne-page .final .actions{justify-content:center}
-.mne-page .contact{font-size:13px;color:#dce6ef;margin-top:20px}.mne-page .contact a{color:white}
-@media(max-width:980px){.mne-page .links{gap:12px}.mne-page .links a{font-size:17px}.mne-page .two-col{gap:35px}.mne-page .steps{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:720px){
-.mne-page .wrap{width:calc(100% - 36px)}.mne-page .nav{padding:12px 0;min-height:0;flex-wrap:wrap;gap:10px}
-.mne-page .mne-brand-logo{width:260px!important;max-width:78%!important;max-height:66px!important}.mne-page .links{width:100%;overflow-x:auto;padding:5px 0 9px;gap:18px}
-.mne-page .links a{font-size:17px}.mne-page section{padding:42px 0}.mne-page .hero{padding:48px 0 36px}
-.mne-page .hero .intro{font-size:16px}.mne-page .actions{flex-direction:column}.mne-page .actions .btn{text-align:center}
-.mne-page .two-col{grid-template-columns:1fr;gap:24px}.mne-page .steps{grid-template-columns:1fr 1fr}
-.mne-page .areas,.mne-page .services,.mne-page .difference{grid-template-columns:1fr}
-.mne-page .deliveries{grid-template-columns:1fr}.mne-page .hero-bottom{font-size:9px;gap:10px 16px}
+:root{--navy:#172E68;--navy2:#102554;--blue:#2785C4;--cyan:#22AFC0;--yellow:#F5D21F;--ink:#17134B;--text:#4A4A4A;--light:#F6F8FB;--line:#DDE4EB}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;font-family:Montserrat,Arial,Helvetica,sans-serif;color:var(--text);line-height:1.6}
+a{text-decoration:none}
+.container{width:min(1120px,90%);margin:auto}
+
+/* CABEÇALHO — mesmo padrão visual da página Eu Líder */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:9999;height:78px;background:rgba(8,25,52,.98);border-bottom:1px solid rgba(255,255,255,.10);box-shadow:0 3px 16px rgba(0,0,0,.16)}
+.header-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{display:block;flex:0 0 auto}
+.brand img{width:245px;max-height:58px;object-fit:contain;display:block}
+.main-nav{display:flex;align-items:center;justify-content:flex-end;gap:28px}
+.main-nav a{color:#fff;font-size:13px;white-space:nowrap}
+.header-contact{display:inline-flex!important;align-items:center;gap:8px;border:1px solid var(--cyan);border-radius:28px;padding:10px 17px;color:#fff!important;font-weight:700}
+.whatsapp-icon{display:inline-flex;width:17px;height:17px;color:currentColor}
+.whatsapp-icon svg{width:100%;height:100%;fill:currentColor}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(90deg,rgba(8,15,29,.97),rgba(11,39,75,.88)),url("https://www.monitorenegocios.com.br/capa%20blog%20monitore.jpg") center/cover;padding:136px 0 58px}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--yellow)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .82fr;gap:46px;align-items:center}
+.eyebrow,.label{color:#40A7E4;text-transform:uppercase;letter-spacing:3px;font-size:14px;font-weight:800;margin-bottom:18px}
+.hero h1{font-size:clamp(42px,4.8vw,62px);line-height:1.04;margin:0 0 16px;color:#fff}
+.hero h1 span{color:var(--blue)}
+.lead{font-size:17px;line-height:1.5;max-width:650px;color:#F4F7FB;margin:0 0 22px}
+.buttons{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;border-radius:32px;padding:15px 28px;font-weight:800;font-size:14px}
+.primary{background:#fff;color:#2456D6}
+.outline{border:1px solid #ffffff88;color:#fff}
+.hero-card{background:#0B3159;border:2px solid var(--cyan);border-radius:16px;padding:25px}
+.hero-card h2{font-size:23px;line-height:1.22;margin:9px 0 13px;color:#fff}
+.hero-card p{font-size:15px;line-height:1.52;margin:0;color:#F4F7FB}
+
+/* SEÇÕES */
+section{padding:58px 0}
+.two,.develop,.forwho{display:grid;grid-template-columns:1fr 1.25fr;gap:58px}
+h2,.big{color:var(--ink);font-size:clamp(30px,3.4vw,44px);line-height:1.14;margin:0;font-weight:800}
+.copy{font-size:16px;line-height:1.58}
+.copy p{margin:0 0 14px}
+.quote{margin-top:28px;padding:22px 25px;border-left:4px solid var(--blue);background:var(--light);color:var(--ink);font-size:20px;font-weight:700}
+.light{background:var(--light)}
+.center{text-align:center}
+.center h2{margin-bottom:15px}
+.sub{max-width:780px;margin:0 auto 34px;font-size:16px;line-height:1.55}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px}
+.box h3{color:var(--blue);font-size:19px;margin:0 0 8px}
+.box p{margin:0;font-size:15px;line-height:1.5}
+.axes{display:grid;gap:0;background:var(--navy);padding:18px 24px;border-radius:12px}
+.axis{display:grid;grid-template-columns:46px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+.axis:last-child{border:0}
+.num{color:#40A7E4;font-weight:800}
+.axis h3{margin:0 0 4px;color:#fff;font-size:19px}
+.axis p{margin:0;font-size:14px;line-height:1.5;color:#E6EDF7}
+.dark{background:var(--navy);color:#fff}
+.dark .label{color:#40A7E4}
+.dark h2{color:#fff}
+.modules{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.module{border:1px solid #ffffff66;border-radius:10px;padding:20px 17px;min-height:170px;background:#ffffff05}
+.module .num{color:#40A7E4;font-size:13px;letter-spacing:1px}
+.module h3{font-size:19px;line-height:1.22;margin:10px 0 8px;color:#fff}
+.module p{font-size:14px;line-height:1.5;color:#E6EDF7;margin:0}
+/* Contraste dos cards de etapas sobre fundo claro */
+.light .module{background:#fff;border:1px solid var(--line)}
+.light .module h3{color:var(--ink)}
+.light .module p{color:var(--text)}
+.light .module .num{color:var(--blue)}
+
+.method-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:32px}
+.method-item{text-align:center;padding:20px 12px}
+.method-item strong{display:block;color:var(--blue);font-size:17px;margin-bottom:5px}
+.method-item p{margin:0;font-size:14px;line-height:1.45}
+.note{text-align:center;margin:30px auto 0;max-width:850px;font-size:17px;color:var(--ink);font-weight:700}
+.forwho{grid-template-columns:1fr 1fr;align-items:center}
+.forwho p{font-size:16px;line-height:1.55}
+.list{display:grid;gap:12px}
+.list div{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);padding:15px 18px;font-weight:700}
+.formats{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:36px}
+.format{border:1px solid var(--line);border-radius:10px;padding:22px;background:#fff}
+.format h3{color:#063C58;margin:0 0 8px;font-size:20px}
+.format p{margin:0;font-size:15px;line-height:1.5}
+.cta{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;text-align:center;padding:58px 20px}
+.cta h2{color:#fff}
+.cta p{max-width:700px;margin:0 auto 24px;font-size:16px;line-height:1.55}
+@media(max-width:950px){
+ .hero-grid,.two,.develop,.forwho{grid-template-columns:1fr}
+ .modules{grid-template-columns:1fr 1fr}
+ .method-grid{grid-template-columns:1fr 1fr}
+ .formats{grid-template-columns:1fr}
+ .main-nav{gap:14px}
+ .main-nav a{font-size:12px}
+ .brand img{width:190px}
 }
-@media(max-width:430px){.mne-page .steps{grid-template-columns:1fr}.mne-page h1{font-size:30px;line-height:1.25;letter-spacing:-.02em;font-weight:800;margin:0 0 18px}}
+@media(max-width:720px){
+ .site-header{height:70px}
+ .header-inner{justify-content:center}
+ .brand img{width:180px}
+ .main-nav{display:none}
+ .hero{padding-top:112px}
+}
+@media(max-width:620px){
+ section{padding:48px 0}
+ .grid2,.modules,.method-grid{grid-template-columns:1fr}
+ .hero h1{font-size:42px}
+ .lead{font-size:16px}
+ .hero-card{padding:21px}
+}
 </style>
 </head>
 <body>
-<div class="mne-page">
-
-<header class="header">
- <div class="wrap nav">
-  <a href="https://www.monitorenegocios.com.br/" aria-label="Monitore Negócios Empresariais">
-   <img class="mne-brand-logo" src="data:image/png;base64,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" alt="Monitore Gestão de Negócios Empresariais">
+<header class="site-header">
+ <div class="container header-inner">
+  <a class="brand" href="https://www.monitorenegocios.com.br/" aria-label="Voltar para a página principal da Monitore">
+   <img src="data:image/png;base64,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" alt="Monitore — Gestão de Negócios Empresariais">
   </a>
-  <nav class="links">
+  <nav class="main-nav" aria-label="Navegação da Assessoria">
    <a href="#assessoria">A Assessoria</a>
    <a href="#atuacao">O que fazemos</a>
    <a href="#processo">Como funciona</a>
-   <a href="#servicos">Nossas soluções</a>
-   <a href="#duvidas">Dúvidas</a>
-   <a class="nav-cta" href="https://wa.me/5511964019921?text=Ol%C3%A1%20Monitore!%20Gostaria%20de%20falar%20sobre%20Assessoria%20em%20Gest%C3%A3o%20Empresarial." aria-label="Fale conosco pelo WhatsApp"><svg class="whatsapp-chat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 11.6a8.2 8.2 0 0 1-12.1 7.2L3 20l1.3-4.8A8.2 8.2 0 1 1 20.2 11.6Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>Fale conosco</a>
+   <a href="#solucoes">Soluções</a>
+   <a href="#faq">FAQ</a>
+   <a class="header-contact" href="https://wa.me/5511964019921?text=Ol%C3%A1%20Monitore!%20Gostaria%20de%20conversar%20sobre%20Assessoria%20em%20Gest%C3%A3o%20Empresarial." target="_blank" rel="noopener">
+    <span class="whatsapp-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.08 0C5.56 0 .25 5.3.25 11.83c0 2.08.55 4.1 1.6 5.9L.17 24l6.42-1.68a11.8 11.8 0 0 0 5.49 1.35h.01c6.52 0 11.83-5.31 11.83-11.84 0-3.16-1.23-6.13-3.42-8.33ZM12.09 21.6h-.01a9.8 9.8 0 0 1-5-1.37l-.36-.22-3.81 1 1.02-3.72-.24-.38a9.78 9.78 0 1 1 8.4 4.69Zm5.37-7.34c-.29-.15-1.73-.85-2-.95-.27-.1-.46-.15-.65.15-.19.29-.74.95-.9 1.14-.16.2-.33.22-.61.07-.29-.15-1.21-.45-2.3-1.43-.85-.76-1.43-1.7-1.6-1.99-.17-.29-.02-.45.13-.6.13-.13.29-.33.43-.49.14-.16.19-.27.29-.46.1-.2.05-.36-.02-.51-.07-.15-.65-1.56-.89-2.14-.23-.56-.47-.48-.65-.49h-.55c-.19 0-.49.07-.75.36-.26.29-.98.96-.98 2.35s1 2.73 1.14 2.92c.14.2 1.96 2.99 4.75 4.2.66.29 1.18.46 1.58.59.66.21 1.26.18 1.74.11.53-.08 1.73-.71 1.97-1.39.24-.69.24-1.28.17-1.4-.07-.12-.26-.19-.55-.34Z"/></svg></span>
+    Fale conosco
+   </a>
   </nav>
  </div>
 </header>
 
 <main>
 <section class="hero" id="assessoria">
- <div class="wrap">
-  <div class="hero-content">
-   <p class="kicker">Estruturação empresarial</p>
-   <h1>Sua empresa precisa de uma gestão mais <span>estruturada?</span></h1>
-   <p class="intro">A Monitore trabalha junto com sua empresa para identificar o que precisa ser organizado, estruturar soluções e apoiar sua implantação. Do financeiro aos processos, das responsabilidades aos resultados.</p>
-   <div class="actions">
-    <a class="btn" href="https://diagnostico.monitorenegocios.com.br/">Apresente seu desafio</a>
-    <a class="btn secondary" href="https://wa.me/5598920010615?text=Ol%C3%A1%20Monitore!%20Gostaria%20de%20agendar%20uma%20reuni%C3%A3o%20sobre%20Assessoria%20em%20Gest%C3%A3o%20Empresarial.">Agendar uma reunião</a>
+ <div class="container hero-grid">
+  <div>
+   <div class="eyebrow">Estruturação empresarial · Monitore</div>
+   <h1>Assessoria em <span>Gestão Empresarial</span></h1>
+   <p class="lead">Sua empresa precisa organizar a gestão, estruturar processos ou fortalecer os controles? A Monitore identifica as necessidades do negócio, desenvolve soluções e trabalha junto com sua equipe para apoiar a implantação.</p>
+   <div class="buttons">
+    <a class="btn primary" href="https://diagnostico.monitorenegocios.com.br/">Apresente seu desafio</a>
+    <a class="btn outline" href="#como-funciona">Como funciona</a>
    </div>
   </div>
-  <div class="hero-bottom"><span>DIAGNÓSTICO</span><span>PRIORIDADES</span><span>SOLUÇÕES</span><span>IMPLANTAÇÃO</span></div>
+  <div class="hero-card">
+   <div class="label">O ponto de partida</div>
+   <h2>O que sua empresa precisa organizar para funcionar melhor?</h2>
+   <p>Não começamos com um pacote pronto. Primeiro entendemos a realidade da empresa, identificamos as prioridades e definimos o trabalho necessário.</p>
+  </div>
  </div>
 </section>
 
 <section>
- <div class="wrap two-col">
-  <div>
-   <p class="kicker">O que é a assessoria</p>
-   <h2>Não basta identificar o problema. É preciso organizar e colocar a solução em prática.</h2>
-  </div>
+ <div class="container two">
+  <div><div class="label">O que é a assessoria</div><h2 class="big">Do diagnóstico à implantação das soluções de gestão.</h2></div>
   <div class="copy">
-   <p>A Assessoria em Gestão Empresarial é um trabalho realizado junto com a empresa para entender suas dificuldades, definir o que precisa ser feito e apoiar a implantação das melhorias.</p>
-   <p>Primeiro, analisamos como a empresa funciona. Depois, definimos as prioridades e estruturamos um plano de trabalho adequado à sua realidade.</p>
-   <div class="callout">Ajudamos o empresário a entender o que precisa ser organizado e trabalhamos para colocar essa organização em prática.</div>
+   <p>A Assessoria em Gestão Empresarial é um serviço em que a Monitore trabalha junto com a empresa para identificar problemas de gestão, definir prioridades, estruturar soluções e apoiar sua implantação.</p>
+   <p>Em termos simples: ajudamos o empresário a entender o que precisa ser organizado na empresa e trabalhamos para colocar essa organização em prática.</p>
+   <div class="quote">Não é apenas analisar a situação e entregar recomendações. É apoiar a empresa na construção e aplicação das soluções necessárias.</div>
   </div>
  </div>
 </section>
 
-<section class="soft">
- <div class="wrap two-col">
+<section class="light" id="processo">
+ <div class="container">
+  <div class="center">
+   <div class="label">Como funciona na prática</div>
+   <h2>Entendemos a empresa antes de definir o trabalho.</h2>
+   <p class="sub">A atuação é construída a partir da realidade do negócio. O diagnóstico orienta quais problemas devem ser tratados, em que ordem e com quais entregas.</p>
+  </div>
+  <div class="modules">
+   <div class="module"><div class="num">ETAPA 01</div><h3>Diagnosticar</h3><p>Analisamos a gestão, os processos, a estrutura organizacional, os controles e os resultados.</p></div>
+   <div class="module"><div class="num">ETAPA 02</div><h3>Identificar prioridades</h3><p>Entendemos quais problemas precisam ser resolvidos e quais melhorias são mais importantes.</p></div>
+   <div class="module"><div class="num">ETAPA 03</div><h3>Estruturar soluções</h3><p>Desenvolvemos instrumentos, métodos, controles, processos e práticas de gestão.</p></div>
+   <div class="module"><div class="num">ETAPA 04</div><h3>Apoiar a implantação</h3><p>Trabalhamos com gestores e equipes para colocar as soluções em funcionamento.</p></div>
+   <div class="module"><div class="num">ETAPA 05</div><h3>Acompanhar a evolução</h3><p>Avaliamos a aplicação, verificamos resultados e orientamos os próximos passos.</p></div>
+   <div class="module"><div class="num">FOCO DO TRABALHO</div><h3>Soluções aplicáveis</h3><p>O objetivo é deixar práticas, controles e rotinas que façam sentido para a operação da empresa.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="atuacao">
+ <div class="container develop">
   <div>
-   <p class="kicker">Problemas que ajudamos a resolver</p>
-   <h2>O que está dificultando a gestão da sua empresa?</h2>
-   <p class="intro">Veja algumas situações em que a Monitore pode atuar.</p>
+   <div class="label">O que a Monitore pode fazer</div>
+   <h2>Seis dimensões que podem ser desenvolvidas conforme a necessidade.</h2>
+   <p class="copy">A empresa não precisa contratar todas as áreas. O diagnóstico identifica o que realmente precisa ser desenvolvido. É possível atuar em uma necessidade específica ou integrar diferentes frentes.</p>
   </div>
-  <div class="problem-list">
-   <div class="problem"><strong>O financeiro está desorganizado?</strong><p>Organizamos contas a pagar e receber, fluxo de caixa, DRE gerencial, orçamento e controles financeiros.</p></div>
-   <div class="problem"><strong>Os processos geram falhas e retrabalho?</strong><p>Mapeamos atividades, desenhamos fluxos, definimos responsáveis e padronizamos procedimentos.</p></div>
-   <div class="problem"><strong>Ninguém sabe exatamente quem faz o quê?</strong><p>Estruturamos organograma, cargos, atribuições, responsabilidades e níveis de decisão.</p></div>
-   <div class="problem"><strong>Você não consegue acompanhar os resultados?</strong><p>Definimos indicadores, metas, painéis de acompanhamento e rotinas de análise.</p></div>
-   <div class="problem"><strong>A empresa cresceu sem planejamento?</strong><p>Organizamos objetivos, prioridades, metas e planos de ação para orientar o negócio.</p></div>
-  </div>
- </div>
-</section>
-
-<section id="processo">
- <div class="wrap">
-  <p class="kicker">Como funciona na prática</p>
-  <h2>Entendemos a empresa antes de definir o trabalho.</h2>
-  <p class="intro">A assessoria não começa com um pacote pronto. Começa com um diagnóstico para identificar necessidades e definir as prioridades.</p>
-  <div class="steps">
-   <article class="step"><span class="n">01</span><h3>Diagnosticar</h3><p>Analisamos a gestão, os processos, a estrutura, os controles e os resultados.</p></article>
-   <article class="step"><span class="n">02</span><h3>Priorizar</h3><p>Identificamos os problemas que precisam ser resolvidos e o que deve vir primeiro.</p></article>
-   <article class="step"><span class="n">03</span><h3>Estruturar</h3><p>Definimos o plano de trabalho, as soluções, as entregas e os responsáveis.</p></article>
-   <article class="step"><span class="n">04</span><h3>Implantar</h3><p>Desenvolvemos e colocamos em prática os instrumentos e as melhorias necessárias.</p></article>
-   <article class="step"><span class="n">05</span><h3>Acompanhar</h3><p>Avaliamos a aplicação, verificamos avanços e orientamos os próximos passos.</p></article>
+  <div class="axes">
+   <div class="axis"><div class="num">01</div><div><h3>Estratégia</h3><p>Planejamento, objetivos, metas, prioridades e planos de ação.</p></div></div>
+   <div class="axis"><div class="num">02</div><div><h3>Organização</h3><p>Organograma, cargos, funções, responsabilidades e níveis de decisão.</p></div></div>
+   <div class="axis"><div class="num">03</div><div><h3>Processos</h3><p>Mapeamento, fluxos, padronização, controles e melhoria dos processos.</p></div></div>
+   <div class="axis"><div class="num">04</div><div><h3>Resultados</h3><p>Indicadores, metas, painéis e acompanhamento do desempenho.</p></div></div>
+   <div class="axis"><div class="num">05</div><div><h3>Finanças</h3><p>DRE gerencial, orçamento, custos, fluxo de caixa e controles financeiros.</p></div></div>
+   <div class="axis"><div class="num">06</div><div><h3>Governança</h3><p>Controles internos, riscos, responsabilidades e alçadas.</p></div></div>
   </div>
  </div>
 </section>
 
-<section class="soft" id="atuacao">
- <div class="wrap">
-  <p class="kicker">O que a Monitore pode fazer</p>
-  <h2>Atuação em seis áreas da gestão empresarial.</h2>
-  <p class="intro">O diagnóstico identifica quais áreas precisam de atenção. Sua empresa pode contratar uma frente específica ou integrar várias delas em um mesmo projeto.</p>
-  <div class="areas">
-   <article class="area"><span class="n">01 · ESTRATÉGIA</span><h3>Gestão Estratégica</h3><p>Organizamos o direcionamento e as prioridades do negócio.</p><ul><li>Planejamento estratégico.</li><li>Objetivos, metas e indicadores.</li><li>Planos de ação e prioridades.</li><li>Desdobramento de metas por área.</li></ul></article>
-   <article class="area"><span class="n">02 · ORGANIZAÇÃO</span><h3>Estruturação Organizacional</h3><p>Definimos como a empresa se organiza e distribui suas responsabilidades.</p><ul><li>Organograma e estrutura de áreas.</li><li>Descrição de cargos e funções.</li><li>Matriz de responsabilidades.</li><li>Alçadas e rotinas gerenciais.</li></ul></article>
-   <article class="area"><span class="n">03 · PROCESSOS</span><h3>Gestão de Processos</h3><p>Organizamos a forma como o trabalho acontece no dia a dia.</p><ul><li>Mapeamento e desenho de processos.</li><li>Fluxogramas e procedimentos.</li><li>Identificação de gargalos e retrabalho.</li><li>Padronização e controles operacionais.</li></ul></article>
-   <article class="area"><span class="n">04 · DESEMPENHO</span><h3>Gestão de Resultados</h3><p>Criamos instrumentos para acompanhar o desempenho da empresa.</p><ul><li>Indicadores e metas por área.</li><li>Painéis gerenciais.</li><li>Reuniões de acompanhamento.</li><li>Planos de ação para desvios.</li></ul></article>
-   <article class="area"><span class="n">05 · FINANÇAS</span><h3>Gestão Financeira e Orçamentária</h3><p>Estruturamos informações e controles para melhorar a gestão financeira.</p><ul><li>Fluxo de caixa e controles financeiros.</li><li>DRE gerencial.</li><li>Orçamento empresarial.</li><li>Custos, despesas e margens.</li></ul></article>
-   <article class="area"><span class="n">06 · GOVERNANÇA</span><h3>Governança e Gestão de Riscos</h3><p>Fortalecemos controles e responsabilidades para dar mais segurança à gestão.</p><ul><li>Controles internos.</li><li>Identificação e avaliação de riscos.</li><li>Responsabilidades e alçadas.</li><li>Planos de tratamento e acompanhamento.</li></ul></article>
+<section class="dark">
+ <div class="container">
+  <div class="center">
+   <div class="label">O que pode ser entregue</div>
+   <h2>Instrumentos e soluções para usar na rotina da empresa.</h2>
+   <p class="sub" style="color:#EDF3FA">As entregas são definidas conforme o diagnóstico e o escopo contratado. O trabalho não se limita à produção de documentos: apoiamos a aplicação das soluções junto à equipe.</p>
   </div>
-  <div class="note">Sua empresa não precisa contratar todas as áreas. O escopo é definido a partir do diagnóstico e das necessidades identificadas.</div>
- </div>
-</section>
-
-<section>
- <div class="wrap">
-  <p class="kicker">Entregas do trabalho</p>
-  <h2>O que fica organizado na sua empresa?</h2>
-  <p class="intro">As entregas variam conforme o projeto contratado. Alguns exemplos do que podemos desenvolver:</p>
-  <div class="deliveries">
-   <article class="delivery"><h3>Estruturas e responsabilidades</h3><p>Organograma, descrição de funções, matriz de responsabilidades e definição de alçadas.</p></article>
-   <article class="delivery"><h3>Processos e padrões</h3><p>Mapas de processos, fluxogramas, procedimentos, instruções e controles.</p></article>
-   <article class="delivery"><h3>Gestão financeira</h3><p>Fluxo de caixa, DRE gerencial, orçamento, controles e indicadores financeiros.</p></article>
-   <article class="delivery"><h3>Planejamento e metas</h3><p>Objetivos, metas, planos de ação e prioridades estratégicas.</p></article>
-   <article class="delivery"><h3>Indicadores e painéis</h3><p>KPIs, painéis gerenciais e instrumentos de acompanhamento de resultados.</p></article>
-   <article class="delivery"><h3>Implantação orientada</h3><p>Orientação aos responsáveis, validação das soluções e acompanhamento das ações previstas.</p></article>
-  </div>
- </div>
-</section>
-
-<section class="dark" id="servicos">
- <div class="wrap">
-  <p class="kicker">Nossas soluções</p>
-  <h2>Qual serviço atende melhor à necessidade da sua empresa?</h2>
-  <p class="intro">Cada modalidade tem uma finalidade. A escolha depende do desafio, da abrangência e do tipo de acompanhamento necessário.</p>
-  <div class="services">
-   <article class="service"><span class="tag">Estruturar a gestão</span><h3>Assessoria em Gestão Empresarial</h3><p>Atua nas necessidades estruturantes da empresa. Pode envolver uma ou várias áreas, com diagnóstico, desenvolvimento de soluções e apoio à implantação.</p></article>
-   <article class="service"><span class="tag">Resolver um desafio específico</span><h3>Sprint de Gestão</h3><p>Projeto com escopo, prazo e entregas definidos para tratar uma necessidade prioritária, como organizar o fluxo de caixa ou padronizar um processo.</p></article>
-   <article class="service"><span class="tag">Acompanhar a gestão</span><h3>Apoio à Gestão</h3><p>Acompanhamento recorrente de indicadores, planos de ação, prioridades e rotinas gerenciais para apoiar a execução e as decisões.</p></article>
-   <article class="service"><span class="tag">Desenvolver o gestor</span><h3>Mentoria em Gestão</h3><p>Orientação ao empresário ou líder para analisar desafios, ampliar sua visão de gestão e desenvolver sua capacidade de decisão.</p></article>
+  <div class="modules">
+   <div class="module"><div class="num">ENTREGA 01</div><h3>Estrutura organizacional</h3><p>Organograma, descrições de funções, matriz de responsabilidades e alçadas.</p></div>
+   <div class="module"><div class="num">ENTREGA 02</div><h3>Processos padronizados</h3><p>Mapas, fluxogramas, procedimentos, padrões de trabalho e controles.</p></div>
+   <div class="module"><div class="num">ENTREGA 03</div><h3>Controles financeiros</h3><p>Fluxo de caixa, DRE gerencial, orçamento e instrumentos de acompanhamento.</p></div>
+   <div class="module"><div class="num">ENTREGA 04</div><h3>Planejamento e metas</h3><p>Objetivos, metas, indicadores e planos de ação alinhados às prioridades.</p></div>
+   <div class="module"><div class="num">ENTREGA 05</div><h3>Painéis de desempenho</h3><p>Indicadores, painéis gerenciais e rotinas de análise dos resultados.</p></div>
+   <div class="module"><div class="num">ENTREGA 06</div><h3>Implantação orientada</h3><p>Orientação aos responsáveis, validação das soluções e acompanhamento das ações previstas.</p></div>
   </div>
  </div>
 </section>
 
 <section>
- <div class="wrap">
-  <p class="kicker">Como podemos começar</p>
-  <h2>O trabalho pode começar por uma necessidade específica.</h2>
-  <div class="difference">
-   <article class="difference-card"><h3>Uma necessidade específica</h3><p class="purpose">Exemplo: organizar o financeiro</p><p>Podemos estruturar os controles financeiros, o fluxo de caixa e a DRE gerencial, sem exigir a contratação de outras áreas.</p></article>
-   <article class="difference-card"><h3>Diferentes necessidades conectadas</h3><p class="purpose">Exemplo: processos e responsabilidades</p><p>Podemos integrar o mapeamento de processos, a definição de responsáveis e a implantação de controles em um projeto.</p></article>
+ <div class="container">
+  <div class="center">
+   <div class="label">Soluções Monitore</div>
+   <h2>Qual serviço faz sentido para o desafio da sua empresa?</h2>
+   <p class="sub">As modalidades têm objetivos diferentes e podem se complementar, conforme a necessidade identificada.</p>
   </div>
-  <div class="note">A proposta é dimensionada após a compreensão do cenário, considerando escopo, etapas, entregas, prazo e participação da equipe.</div>
- </div>
-</section>
-
-<section class="soft" id="duvidas">
- <div class="wrap">
-  <p class="kicker">Dúvidas frequentes</p>
-  <h2>O que você precisa saber antes de começar.</h2>
-  <div class="faq">
-   <details><summary>Preciso contratar todas as seis áreas?</summary><p>Não. A empresa pode contratar somente a área que precisa desenvolver. O diagnóstico ajuda a identificar se outras frentes também precisam ser trabalhadas.</p></details>
-   <details><summary>A Monitore entrega apenas relatórios e documentos?</summary><p>Não. Os documentos e instrumentos são meios para organizar o trabalho. A assessoria também pode incluir orientação e apoio à implantação das soluções, conforme o escopo contratado.</p></details>
-   <details><summary>Como é definido o investimento?</summary><p>O investimento depende das necessidades identificadas, das áreas envolvidas, das entregas, do prazo e da intensidade de atuação. A proposta é elaborada após a análise do escopo.</p></details>
-   <details><summary>Quanto tempo dura a assessoria?</summary><p>O prazo varia conforme a complexidade do trabalho, as entregas e a disponibilidade dos gestores e equipes envolvidos.</p></details>
-   <details><summary>Minha empresa pode contratar somente um módulo?</summary><p>Sim. É possível contratar uma intervenção específica ou combinar diferentes áreas em um projeto integrado.</p></details>
+  <div class="formats">
+   <div class="format"><h3>Assessoria em Gestão Empresarial</h3><p><strong>Estruturar a gestão.</strong> Atua em necessidades estruturantes da empresa, em uma ou várias áreas, com diagnóstico, desenvolvimento de soluções e apoio à implantação.</p></div>
+   <div class="format"><h3>Sprint de Gestão</h3><p><strong>Resolver um desafio específico.</strong> Projeto com escopo, prazo e entregas definidos para tratar uma necessidade prioritária, como organizar o fluxo de caixa ou um processo.</p></div>
+   <div class="format"><h3>Apoio à Gestão</h3><p><strong>Acompanhar a gestão.</strong> Acompanhamento recorrente de indicadores, planos de ação, prioridades e rotinas gerenciais.</p></div>
+   <div class="format"><h3>Mentoria em Gestão</h3><p><strong>Desenvolver o gestor.</strong> Orientação ao empresário ou líder para analisar desafios, desenvolver competências e tomar decisões.</p></div>
   </div>
  </div>
 </section>
 
-<section class="final" id="contato">
- <div class="wrap">
-  <p class="kicker">Vamos conversar</p>
-  <h2>O que sua empresa precisa organizar neste momento?</h2>
-  <p>Apresente seu desafio. Vamos entender a necessidade da empresa e avaliar como a Monitore pode ajudar a estruturar as soluções e apoiar sua implantação.</p>
-  <div class="actions">
-   <a class="btn" href="https://diagnostico.monitorenegocios.com.br/">Apresente seu desafio</a>
-   <a class="btn secondary" href="https://wa.me/5598920010615?text=Ol%C3%A1%20Monitore!%20Gostaria%20de%20agendar%20uma%20reuni%C3%A3o%20sobre%20Assessoria%20em%20Gest%C3%A3o%20Empresarial.">Agendar uma reunião</a>
+<section class="light" id="para-quem">
+ <div class="container forwho">
+  <div>
+   <div class="label">Como podemos começar</div>
+   <h2>Uma necessidade específica ou um projeto mais abrangente.</h2>
+   <p>A empresa pode começar por uma área prioritária ou integrar diferentes frentes em um projeto de estruturação. O escopo é dimensionado depois de compreender o cenário.</p>
   </div>
-  <div class="contact">comercial@monitorenegocios.com.br</div>
+  <div class="list">
+   <div>Organizar somente a gestão financeira.</div>
+   <div>Mapear e padronizar os processos da operação.</div>
+   <div>Definir funções e responsabilidades dos gestores.</div>
+   <div>Implantar indicadores e rotina de acompanhamento.</div>
+   <div>Integrar várias áreas em um projeto de gestão.</div>
+  </div>
+ </div>
+</section>
+
+<section id="faq">
+ <div class="container">
+  <div class="center">
+   <div class="label">Dúvidas frequentes</div>
+   <h2>Antes de começar a assessoria.</h2>
+   <p class="sub">Algumas respostas para entender como o trabalho é construído.</p>
+  </div>
+  <div class="grid2">
+   <div class="box"><h3>Preciso contratar todas as seis áreas?</h3><p>Não. A empresa pode contratar somente a frente que precisa desenvolver. O diagnóstico ajuda a identificar se outras áreas também precisam de atenção.</p></div>
+   <div class="box"><h3>A Monitore entrega apenas relatórios e documentos?</h3><p>Não. Os instrumentos são meios para organizar o trabalho. A assessoria pode incluir orientação e apoio à implantação das soluções, conforme o escopo contratado.</p></div>
+   <div class="box"><h3>Como é definido o investimento?</h3><p>O investimento depende das necessidades identificadas, das áreas envolvidas, das entregas, do prazo e da intensidade de atuação.</p></div>
+   <div class="box"><h3>Quanto tempo dura a assessoria?</h3><p>O prazo varia conforme a complexidade do trabalho, as entregas e a disponibilidade dos gestores e equipes envolvidos.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="cta" id="contato">
+ <div class="container">
+  <div class="label">Vamos conversar</div>
+  <h2>Sua empresa está pronta para organizar a gestão?</h2>
+  <p>Apresente o desafio que está enfrentando. Vamos entender a necessidade e avaliar como a Monitore pode ajudar a estruturar as soluções e apoiar sua implantação.</p>
+  <a class="btn primary" href="https://wa.me/5511964019921?text=Ol%C3%A1%20Monitore!%20Gostaria%20de%20conversar%20sobre%20Assessoria%20em%20Gest%C3%A3o%20Empresarial." target="_blank" rel="noopener">Fale conosco</a>
  </div>
 </section>
 </main>
-</div>
+<script>
+document.querySelectorAll('.main-nav a[href^="#"]').forEach(link=>{
+ link.addEventListener('click',function(e){
+  const target=document.querySelector(this.getAttribute('href'));
+  if(!target)return;
+  e.preventDefault();
+  const header=document.querySelector('.site-header');
+  const y=target.getBoundingClientRect().top+window.pageYOffset-header.offsetHeight-10;
+  window.scrollTo({top:y,behavior:'smooth'});
+ });
+});
+</script>
 </body>
 </html>
