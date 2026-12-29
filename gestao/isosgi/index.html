@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="favicon.png" rel="icon" type="image/png"/>
+<link href="favicon.png" rel="apple-touch-icon"/>
+<title>Preparação para Certificação ISO/SGI | Monitore Negócios</title>
+<meta content="Apoio da Monitore na preparação para certificações ISO e Sistemas de Gestão Integrados (SGI), com estruturação de processos, documentação e controles." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--navy:#172E68;--navy2:#102554;--blue:#2785C4;--cyan:#22AFC0;--yellow:#F5D21F;--ink:#17134B;--text:#4A4A4A;--light:#F6F8FB;--line:#DDE4EB}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;font-family:Montserrat,Arial,Helvetica,sans-serif;color:var(--text);line-height:1.6}
+a{text-decoration:none}
+.container{width:min(1120px,90%);margin:auto}
+
+/* CABEÇALHO — mesmo padrão visual da página Eu Líder */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:9999;height:78px;background:rgba(8,25,52,.98);border-bottom:1px solid rgba(255,255,255,.10);box-shadow:0 3px 16px rgba(0,0,0,.16)}
+.header-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{display:block;flex:0 0 auto}
+.brand img{width:245px;max-height:58px;object-fit:contain;display:block}
+.main-nav{display:flex;align-items:center;justify-content:flex-end;gap:28px}
+.main-nav a{color:#fff;font-size:13px;white-space:nowrap}
+.header-contact{display:inline-flex!important;align-items:center;gap:8px;border:1px solid var(--cyan);border-radius:28px;padding:10px 17px;color:#fff!important;font-weight:700}
+.whatsapp-icon{display:inline-flex;width:17px;height:17px;color:currentColor}
+.whatsapp-icon svg{width:100%;height:100%;fill:currentColor}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(90deg,rgba(8,15,29,.97),rgba(11,39,75,.88)),url("https://www.monitorenegocios.com.br/capa%20blog%20monitore.jpg") center/cover;padding:136px 0 58px}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--yellow)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .82fr;gap:46px;align-items:center}
+.eyebrow,.label{color:#40A7E4;text-transform:uppercase;letter-spacing:3px;font-size:14px;font-weight:800;margin-bottom:18px}
+.hero h1{font-size:clamp(38px,4.4vw,56px);line-height:1.04;margin:0 0 16px;color:#fff}
+.hero h1 span{color:var(--blue)}
+.lead{font-size:17px;line-height:1.5;max-width:650px;color:#F4F7FB;margin:0 0 22px}
+.buttons{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;border-radius:32px;padding:15px 28px;font-weight:800;font-size:14px}
+.primary{background:#fff;color:#2456D6}
+.outline{border:1px solid #ffffff88;color:#fff}
+.hero-card{background:#0B3159;border:2px solid var(--cyan);border-radius:16px;padding:25px}
+.hero-card h2{font-size:23px;line-height:1.22;margin:9px 0 13px;color:#fff}
+.hero-card p{font-size:15px;line-height:1.52;margin:0;color:#F4F7FB}
+
+/* SEÇÕES */
+section{padding:58px 0}
+.two,.develop,.forwho{display:grid;grid-template-columns:1fr 1.25fr;gap:58px}
+h2,.big{color:var(--ink);font-size:clamp(28px,3.1vw,40px);line-height:1.14;margin:0;font-weight:800}
+.copy{font-size:16px;line-height:1.58}
+.copy p{margin:0 0 14px}
+.quote{margin-top:28px;padding:22px 25px;border-left:4px solid var(--blue);background:var(--light);color:var(--ink);font-size:18px;font-weight:700}
+.light{background:var(--light)}
+.center{text-align:center}
+.center h2{margin-bottom:15px}
+.sub{max-width:780px;margin:0 auto 34px;font-size:16px;line-height:1.55}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px}
+.box h3{color:var(--blue);font-size:19px;margin:0 0 8px}
+.box p{margin:0;font-size:15px;line-height:1.5}
+.axes{display:grid;gap:0;background:var(--navy);padding:18px 24px;border-radius:12px}
+.axis{display:grid;grid-template-columns:46px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+.axis:last-child{border:0}
+.num{color:#40A7E4;font-weight:800}
+.axis h3{margin:0 0 4px;color:#fff;font-size:19px}
+.axis p{margin:0;font-size:14px;line-height:1.5;color:#E6EDF7}
+.dark{background:var(--navy);color:#fff}
+.dark .label{color:#40A7E4}
+.dark h2{color:#fff}
+.modules{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.normas-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+#atuacao .modules,#temas .modules{grid-template-columns:repeat(4,minmax(0,1fr))}
+.module{border:1px solid #ffffff66;border-radius:10px;padding:20px 17px;min-height:170px;background:#ffffff05}
+.module .num{color:#40A7E4;font-size:13px;letter-spacing:1px}
+.module h3{font-size:19px;line-height:1.22;margin:10px 0 8px;color:#fff}
+.module p{font-size:14px;line-height:1.5;color:#E6EDF7;margin:0}
+/* Contraste dos cards de etapas sobre fundo claro */
+.light .module{background:#fff;border:1px solid var(--line)}
+.light .module h3{color:var(--ink)}
+.light .module p{color:var(--text)}
+.light .module .num{color:var(--blue)}
+
+.method-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:32px}
+.method-item{text-align:center;padding:20px 12px}
+.method-item strong{display:block;color:var(--blue);font-size:17px;margin-bottom:5px}
+.method-item p{margin:0;font-size:14px;line-height:1.45}
+.note{text-align:center;margin:30px auto 0;max-width:850px;font-size:17px;color:var(--ink);font-weight:700}
+.forwho{grid-template-columns:1fr 1fr;align-items:center}
+.forwho p{font-size:16px;line-height:1.55}
+.list{display:grid;gap:12px}
+.list div{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);padding:15px 18px;font-weight:700}
+.formats{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:36px}
+.format{border:1px solid var(--line);border-radius:10px;padding:22px;background:#fff}
+.format h3{color:#063C58;margin:0 0 8px;font-size:20px}
+.format p{margin:0;font-size:15px;line-height:1.5}
+.cta{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;text-align:center;padding:58px 20px}
+.cta h2{color:#fff}
+.cta p{max-width:700px;margin:0 auto 24px;font-size:16px;line-height:1.55}
+@media(max-width:950px){
+ .hero-grid,.two,.develop,.forwho{grid-template-columns:1fr}
+ .modules{grid-template-columns:1fr 1fr}
+ .normas-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #atuacao .modules,#temas .modules{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .method-grid{grid-template-columns:1fr 1fr}
+ .formats{grid-template-columns:1fr}
+ .main-nav{gap:14px}
+ .main-nav a{font-size:12px}
+ .brand img{width:190px}
+}
+@media(max-width:720px){
+ .site-header{height:70px}
+ .header-inner{justify-content:center}
+ .brand img{width:180px}
+ .main-nav{display:none}
+ .hero{padding-top:112px}
+}
+@media(max-width:620px){
+ section{padding:48px 0}
+ .grid2,.modules,.method-grid{grid-template-columns:1fr}
+ .normas-grid{grid-template-columns:1fr}
+ #atuacao .modules,#temas .modules{grid-template-columns:1fr}
+ .hero h1{font-size:42px}
+ .lead{font-size:16px}
+ .hero-card{padding:21px}
+}
+
+.forwho{grid-template-columns:1fr 1fr;align-items:center}
+.forwho p{font-size:16px;line-height:1.55}
+.list{display:grid;gap:12px}
+.list div{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);padding:15px 18px;font-weight:700;color:var(--ink)}
+.formats{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:30px}
+.format{border:1px solid var(--line);border-radius:10px;padding:22px;background:#fff}
+.format h3{color:#063C58;margin:0 0 8px;font-size:20px}
+.format p{margin:0;font-size:15px;line-height:1.5}
+@media(max-width:950px){.forwho{grid-template-columns:1fr}.formats{grid-template-columns:1fr}}
+
+/* COMPARAÇÃO ENTRE SOLUÇÕES */
+.solutions-compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.solution-card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:10px;padding:24px}
+.solution-card.featured{border-top-color:var(--cyan)}
+.solution-card h3{margin:0 0 10px;color:var(--ink);font-size:20px}
+.solution-card .purpose{margin:0 0 12px;color:var(--blue);font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.7px}
+.solution-card p{margin:0;font-size:15px;line-height:1.55}
+.solution-card strong{color:var(--ink)}
+@media(max-width:850px){.solutions-compare{grid-template-columns:1fr}}
+
+/* MENTORIA — comparação e conteúdos específicos */
+.mentor-topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.mentor-topic{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px}
+.mentor-topic h3{margin:0 0 8px;color:var(--blue);font-size:19px}
+.mentor-topic p{margin:0;font-size:15px;line-height:1.55}
+.solutions-compare.mentoria-compare{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:950px){.solutions-compare.mentoria-compare{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.mentor-topics,.solutions-compare.mentoria-compare{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<a aria-label="Voltar para a página principal da Monitore" class="brand" href="https://www.monitorenegocios.com.br/">
+<img alt="Monitore — Gestão de Negócios Empresariais" src="data:image/png;base64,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"/>
+</a>
+<nav aria-label="Navegação da Preparação ISO/SGI" class="main-nav"><a href="#certificacao">A solução</a><a href="#atuacao">Nossa atuação</a><a href="#como-funciona">Como funciona</a><a href="#para-quem">Para quem é</a><a href="#faq">FAQ</a><a class="header-contact" href="https://wa.me/5511964019921?text=Ol%C3%A1%20Monitore!%20Gostaria%20de%20conversar%20sobre%20prepara%C3%A7%C3%A3o%20para%20certifica%C3%A7%C3%A3o%20ISO%2FSGI." rel="noopener" target="_blank"><span aria-hidden="true" class="whatsapp-icon"><svg viewbox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.08 0C5.56 0 .25 5.3.25 11.83c0 2.08.55 4.1 1.6 5.9L.17 24l6.42-1.68a11.8 11.8 0 0 0 5.49 1.35h.01c6.52 0 11.83-5.31 11.83-11.84 0-3.16-1.23-6.13-3.42-8.33ZM12.09 21.6h-.01a9.8 9.8 0 0 1-5-1.37l-.36-.22-3.81 1 1.02-3.72-.24-.38a9.78 9.78 0 1 1 8.4 4.69Zm5.37-7.34c-.29-.15-1.73-.85-2-.95-.27-.1-.46-.15-.65.15-.19.29-.74.95-.9 1.14-.16.2-.33.22-.61.07-.29-.15-1.21-.45-2.3-1.43-.85-.76-1.43-1.7-1.6-1.99-.17-.29-.02-.45.13-.6.13-.13.29-.33.43-.49.14-.16.19-.27.29-.46.1-.2.05-.36-.02-.51-.07-.15-.65-1.56-.89-2.14-.23-.56-.47-.48-.65-.49h-.55c-.19 0-.49.07-.75.36-.26.29-.98.96-.98 2.35s1 2.73 1.14 2.92c.14.2 1.96 2.99 4.75 4.2.66.29 1.18.46 1.58.59.66.21 1.26.18 1.74.11.53-.08 1.73-.71 1.97-1.39.24-.69.24-1.28.17-1.4-.07-.12-.26-.19-.55-.34Z"></path></svg></span>Fale conosco</a></nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="certificacao">
+ <div class="container hero-grid"><div>
+  <div class="eyebrow">Sistemas de Gestão · ISO · SGI</div>
+  <h1>Preparação para Certificação <span>ISO/SGI</span></h1>
+  <p class="lead">Apoio na estruturação e preparação de sistemas de gestão, organização de processos, documentação e controles, conforme os requisitos das normas aplicáveis. A Monitore trabalha junto com sua empresa para transformar requisitos em práticas de gestão incorporadas à rotina.</p>
+  <div class="buttons"><a class="btn primary" href="https://diagnostico.monitorenegocios.com.br/">Apresente seu desafio</a><a class="btn outline" href="#como-funciona">Como funciona</a></div>
+ </div><div class="hero-card"><div class="label">Preparação estruturada</div><h2>Mais organização. Processos consistentes. Gestão preparada para auditorias.</h2><p>Um trabalho orientado à realidade da empresa, com prioridades claras, evidências organizadas e envolvimento das equipes.</p></div></div>
+</section>
+<section><div class="container two"><div><div class="label">O que é a preparação ISO/SGI</div><h2 class="big">Preparar a empresa é mais do que organizar documentos.</h2></div><div class="copy"><p>A preparação para certificação consiste em apoiar a empresa na estruturação, adequação ou melhoria do seu Sistema de Gestão, considerando o contexto do negócio e os requisitos das normas aplicáveis.</p><p>O trabalho envolve compreender como a empresa opera, avaliar práticas existentes, identificar lacunas, organizar processos e responsabilidades, desenvolver ou revisar informações documentadas e fortalecer controles e evidências.</p><div class="quote">O objetivo é construir um sistema de gestão aplicável à rotina da empresa — não apenas um conjunto de documentos para apresentar durante a auditoria.</div></div></div></section>
+<section class="light" id="atuacao"><div class="container"><div class="center"><div class="label">Nossa atuação</div><h2>Da análise inicial à preparação para auditorias.</h2><p class="sub">A atuação é dimensionada conforme o porte da empresa, o estágio de maturidade do sistema e as normas incluídas no escopo.</p></div><div class="modules">
+ <div class="module"><div class="num">01 · DIAGNÓSTICO</div><h3>Análise de aderência</h3><p>Avaliação das práticas existentes, identificação de lacunas e priorização dos requisitos que precisam ser tratados.</p></div>
+ <div class="module"><div class="num">02 · PROCESSOS</div><h3>Organização dos processos</h3><p>Mapeamento de processos, definição de responsabilidades, critérios operacionais, interações e controles necessários.</p></div>
+ <div class="module"><div class="num">03 · DOCUMENTAÇÃO</div><h3>Estruturação documental</h3><p>Elaboração, revisão e organização de políticas, procedimentos, instruções, registros e demais informações documentadas aplicáveis.</p></div>
+ <div class="module"><div class="num">04 · CONTROLES</div><h3>Implantação e evidências</h3><p>Apoio à implementação de controles, indicadores, registros e rotinas para demonstrar a aplicação do sistema.</p></div>
+</div></div></section>
+<section class="dark"><div class="container"><div class="center"><div class="label">Normas e sistemas de gestão</div><h2>Uma preparação alinhada ao escopo da sua empresa.</h2><p class="sub" style="color:#EDF3FA">O escopo é definido conforme as atividades, os riscos, as obrigações e os objetivos da organização.</p></div><div class="modules normas-grid">
+ <div class="module"><div class="num">QUALIDADE</div><h3>ISO 9001</h3><p>Sistema de Gestão da Qualidade: foco no cliente, processos, padronização, avaliação de desempenho e melhoria contínua.</p></div>
+ <div class="module"><div class="num">MEIO AMBIENTE</div><h3>ISO 14001</h3><p>Sistema de Gestão Ambiental: aspectos e impactos ambientais, obrigações de conformidade, controles operacionais e desempenho ambiental.</p></div>
+ <div class="module"><div class="num">SAÚDE E SEGURANÇA</div><h3>ISO 45001</h3><p>Sistema de Gestão de Saúde e Segurança Ocupacional: perigos, riscos, participação dos trabalhadores e controles operacionais.</p></div>
+ <div class="module"><div class="num">INTEGRAÇÃO</div><h3>SGI</h3><p>Integração de requisitos e rotinas de diferentes sistemas de gestão, evitando duplicidades e favorecendo uma visão coordenada.</p></div>
+</div><p class="note" style="color:#fff">As normas e versões aplicáveis são confirmadas na definição do escopo do projeto. Além dessas, também preparamos empresas para auditorias com base em outras normas e referenciais de gestão, conforme a necessidade da organização e a competência técnica da equipe. Consulte-nos para avaliar o escopo adequado.</p></div></section>
+<section class="light" id="como-funciona"><div class="container"><div class="center"><div class="label">Como funciona na prática</div><h2>Um caminho organizado para estruturar e preparar o sistema.</h2><p class="sub">As etapas são ajustadas ao contexto e à realidade operacional de cada organização.</p></div><div class="modules">
+ <div class="module"><div class="num">ETAPA 01</div><h3>Diagnosticar</h3><p>Conhecemos a empresa, seus processos, práticas existentes, escopo pretendido e requisitos aplicáveis.</p></div>
+ <div class="module"><div class="num">ETAPA 02</div><h3>Planejar</h3><p>Definimos prioridades, responsáveis, cronograma de trabalho e plano de adequação do sistema.</p></div>
+ <div class="module"><div class="num">ETAPA 03</div><h3>Estruturar</h3><p>Organizamos processos, responsabilidades, documentação, critérios e controles necessários.</p></div>
+ <div class="module"><div class="num">ETAPA 04</div><h3>Implementar</h3><p>Apoiamos a aplicação das práticas, a orientação das equipes e a geração de registros e evidências.</p></div>
+ <div class="module"><div class="num">ETAPA 05</div><h3>Avaliar</h3><p>Apoiamos a verificação do sistema, o tratamento de não conformidades e a preparação para auditorias.</p></div>
+ <div class="module"><div class="num">ETAPA 06</div><h3>Consolidar</h3><p>Orientamos a continuidade das rotinas para que o sistema permaneça integrado à gestão do negócio.</p></div>
+</div></div></section>
+<section id="para-quem"><div class="container forwho"><div><div class="label">Para quem é</div><h2>Para empresas que precisam estruturar ou fortalecer seu sistema de gestão.</h2><p>O apoio é indicado para organizações que buscam iniciar uma jornada de certificação, adequar um sistema existente ou integrar práticas de gestão às suas operações.</p></div><div class="list">
+ <div>Empresas que pretendem buscar uma certificação ISO e precisam compreender os requisitos e organizar sua preparação.</div>
+ <div>Organizações que já possuem um sistema de gestão, mas precisam revisar processos, documentos e controles.</div>
+ <div>Empresas que desejam integrar sistemas de qualidade, meio ambiente e saúde e segurança ocupacional.</div>
+ <div>Negócios que precisam padronizar processos, definir responsabilidades e fortalecer a gestão por evidências.</div>
+ <div>Equipes que precisam se preparar para auditorias internas, externas ou de manutenção da certificação.</div>
+ <div>Organizações que desejam tornar o sistema de gestão mais simples, útil e conectado aos resultados.</div>
+</div></div></section>
+<section class="light"><div class="container"><div class="center"><div class="label">O que pode ser desenvolvido</div><h2>Entregas construídas conforme o diagnóstico e o escopo.</h2><p class="sub">Os produtos do trabalho são definidos de acordo com as lacunas identificadas e os requisitos aplicáveis.</p></div><div class="grid2">
+ <div class="box"><h3>Diagnóstico e plano de adequação</h3><p>Levantamento de aderência, matriz de requisitos, oportunidades de melhoria e plano de ação priorizado.</p></div>
+ <div class="box"><h3>Processos e responsabilidades</h3><p>Mapas de processos, fluxos, matriz de responsabilidades e critérios para execução e controle.</p></div>
+ <div class="box"><h3>Documentação e registros</h3><p>Políticas, procedimentos, instruções, formulários, registros e controle de informações documentadas.</p></div>
+ <div class="box"><h3>Indicadores e controles</h3><p>Indicadores de desempenho, monitoramento de objetivos, controles operacionais e evidências.</p></div>
+ <div class="box"><h3>Preparação para auditorias e tratamento de desvios</h3><p>Orientação para organizar evidências, compreender os critérios de avaliação, tratar não conformidades e estruturar ações corretivas.</p></div>
+ <div class="box"><h3>Orientação das equipes</h3><p>Alinhamento sobre requisitos, responsabilidades e práticas necessárias para manter o sistema em funcionamento.</p></div>
+</div></div></section>
+<section class="light" id="formacao-auditores">
+ <div class="container">
+  <div class="center">
+   <div class="label">Formação de Auditores Internos</div>
+   <h2>Prepare pessoas para avaliar o sistema de gestão com segurança e método.</h2>
+   <p class="sub">Formação prática para desenvolver competências de auditoria interna, com acompanhamento dos auditores na aplicação do conhecimento.</p>
+  </div>
+  <div class="grid2">
+   <div class="box"><h3>Capacitação técnica</h3><p>Fundamentos da auditoria, interpretação dos requisitos aplicáveis, princípios e responsabilidades do auditor interno.</p></div>
+   <div class="box"><h3>Planejamento e condução</h3><p>Elaboração do programa e do plano de auditoria, preparação de listas de verificação, entrevistas e coleta de evidências.</p></div>
+   <div class="box"><h3>Relato dos resultados</h3><p>Classificação e registro de constatações, descrição de não conformidades, elaboração de relatórios e comunicação dos resultados.</p></div>
+   <div class="box"><h3>Acompanhamento dos auditores</h3><p>Apoio orientado na preparação e realização das auditorias internas, com acompanhamento da atuação dos auditores, esclarecimento de dúvidas e orientação para evolução da prática.</p></div>
+  </div>
+  <p class="note" style="margin-top:20px">A formação pode ser direcionada às normas e aos sistemas de gestão contemplados no escopo da empresa. O formato e a carga horária são definidos conforme o nível de experiência dos participantes e as necessidades identificadas.</p>
+ </div>
+</section>
+<section class="light" id="solucoes-relacionadas"><div class="container"><div class="center"><div class="label">Atuação integrada</div><h2>Preparação ISO/SGI e os demais serviços da Monitore.</h2><p class="sub">A preparação pode ser conduzida como um projeto específico e, quando necessário, combinada com outras frentes de desenvolvimento da gestão.</p></div><div class="solutions-compare mentoria-compare">
+ <article class="solution-card featured"><div class="purpose">Sistema de gestão</div><h3>Preparação ISO/SGI</h3><p>Para estruturar ou adequar processos, documentação e controles conforme requisitos normativos aplicáveis. <strong>O foco é preparar e fortalecer o sistema de gestão.</strong></p></article>
+ <article class="solution-card"><div class="purpose">Estruturação empresarial</div><h3>Assessoria em Gestão</h3><p>Para desenvolver áreas da gestão a partir de diagnóstico e prioridades empresariais. <strong>O foco é fortalecer a gestão do negócio.</strong></p></article>
+ <article class="solution-card"><div class="purpose">Projeto direcionado</div><h3>Sprint de Gestão</h3><p>Para resolver um desafio delimitado, com escopo, prazo e entregas acordados. <strong>O foco é uma solução específica.</strong></p></article>
+ <article class="solution-card"><div class="purpose">Acompanhamento</div><h3>Apoio à Gestão</h3><p>Para acompanhar indicadores, prioridades, planos de ação e rotinas gerenciais. <strong>O foco é dar continuidade à execução.</strong></p></article>
+</div></div></section>
+<section id="faq"><div class="container"><div class="center"><div class="label">Dúvidas frequentes</div><h2>Antes de iniciar a preparação ISO/SGI.</h2><p class="sub">Alguns pontos importantes sobre escopo, implantação e certificação.</p></div><div class="grid2">
+ <div class="box"><h3>A Monitore realiza a certificação?</h3><p>Não. A Monitore apoia a preparação e a estruturação do sistema de gestão. A auditoria de certificação e a decisão de conceder o certificado são realizadas por organismo certificador independente.</p></div>
+ <div class="box"><h3>A empresa precisa começar do zero?</h3><p>Não. O trabalho começa pelo diagnóstico das práticas existentes. O que já atende aos requisitos pode ser aproveitado e aprimorado.</p></div>
+ <div class="box"><h3>É possível preparar mais de uma norma?</h3><p>Sim. Quando fizer sentido para a organização, o projeto pode considerar a integração de requisitos de diferentes normas em um Sistema de Gestão Integrado.</p></div>
+ <div class="box"><h3>A documentação é padronizada para todas as empresas?</h3><p>Não. A documentação é dimensionada conforme o contexto, os processos, os riscos e os requisitos aplicáveis. O objetivo é que seja útil e praticável.</p></div>
+ <div class="box"><h3>Quanto tempo leva a preparação?</h3><p>O prazo depende do escopo, da maturidade do sistema, da disponibilidade das equipes e das adequações necessárias. É definido após o diagnóstico inicial.</p></div>
+ <div class="box"><h3>A preparação garante a certificação?</h3><p>Não é possível garantir a decisão do organismo certificador. A Monitore apoia a empresa na preparação e na melhoria do sistema; a certificação depende da avaliação independente e do atendimento aos requisitos.</p></div>
+</div></div></section>
+<section class="cta" id="contato"><div class="container"><div class="label">Vamos conversar</div><h2>Sua empresa está se preparando para uma certificação ISO?</h2><p>Conte à Monitore quais normas ou sistemas de gestão deseja estruturar. Vamos compreender o cenário e avaliar o apoio adequado à realidade da sua empresa.</p><a class="btn primary" href="https://wa.me/5511964019921?text=Ol%C3%A1%20Monitore!%20Gostaria%20de%20conversar%20sobre%20prepara%C3%A7%C3%A3o%20para%20certifica%C3%A7%C3%A3o%20ISO%2FSGI." rel="noopener" target="_blank">Fale conosco</a></div></section>
+</main>
+<script>
+document.querySelectorAll('.main-nav a[href^="#"]').forEach(link=>{
+ link.addEventListener('click',function(e){const target=document.querySelector(this.getAttribute('href'));if(!target)return;e.preventDefault();const header=document.querySelector('.site-header');const y=target.getBoundingClientRect().top+window.pageYOffset-header.offsetHeight-10;window.scrollTo({top:y,behavior:'smooth'});});
+});
+</script>
+</body>
+</html>
